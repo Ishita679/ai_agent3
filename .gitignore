@@ -1,0 +1,5 @@
+node_modules/
+.env
+.DS_Store
+server/src/uploads/*
+!server/src/uploads/DATA-STRUCTURE-BOOK-12.pdf
